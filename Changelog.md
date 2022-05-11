@@ -1,3 +1,25 @@
+## 5.0.0
+
+**Compte illimité :**
+
+Il est maintenant possible d'avoir un nombre illimité de comptes dans Twitterminal.
+
+**Timeline :**
+
+Il est désormais possible d'afficher sa timeline, et de pouvoir interagir avec les tweets affichés. Il est aussi possible d'afficher votre fil principal (la page d'accueil de Twitter), votre fil de notifications (la catégorie "Mentions" sur Twitter) ainsi que la liste des tweets présents sur votre profil.
+
+**Analyseur de configuration Twitterminal :**
+
+Un nouvel outil a été rajouté (`twitterminal-config-analyzer`), permettant d'analyser, modifier et supprimer des configurations Twitterminal.
+
+**Ajouts mineurs :**
+
+1. Des séparateurs ont été ajoutés dans certains endroits (tel que le menu de configuration principale).
+2. Il est possible de se connecter à l'aide d'identifiants de compte développeur, depuis le menu de premier démarrage.
+3. Lors de la connexion avec un compte utilisateur sur téléphone, la page affiché après avoir autorisé Twitterminal à utiliser votre compte Twitter est un petit peu plus responsive.
+4. Le chemin de la configuration est le même que pour Linux, quand on utilise Twitterminal sur [Android](https://termux.com).
+
+
 ## v4.2.0
 
 **Importation/exportation locale :**
@@ -13,6 +35,7 @@ Vous pouvez dorénavant utiliser un argument en démarrant Twitterminal, pour co
 3. `config`
 4. `timeline`
 5. `profil`
+
 
 
 ## v4.1.0
