@@ -3,6 +3,7 @@ Twitterminal est un CLI permettant d'utiliser Twitter depuis son terminal, tout 
 ## Installation
 
 > [Node.js](https://nodejs.org/) v15 ou plus nécessaire
+
 > [Git](https://git-scm.com/) nécessaire dans l'installation manuelle
 
 **Installer avec npm *(recommendé)* :**
