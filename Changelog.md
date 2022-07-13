@@ -1,3 +1,40 @@
+## v6.0.0
+
+**Actions de masse :**
+
+Les actions de masses sont désormais disponibles, avec une [page du wiki](https://github.com/johan-perso/twitterminal/wiki/Actions-de-masse) dédié pour plus d'informations.
+
+**Vue d'un profil :**
+
+Lors de l'affichage d'un profil, un menu permettant plusieurs options a été rajoutés :
+
+1. Affichage des tweets
+2. Affichage du profil dans le navigateur
+3. Follow/unfollow
+4. Éditer le profil (si on visionne le sien)
+
+**Timeline :**
+
+Dans la dernière version, si on tentait de supprimer un tweet à partir de l'affichage de la timeline, mais qu'on ne confirmait pas, le tweet était quand même supprimé, et bah c'est plus le cas. On peut aussi citer (quote-rt) un tweet maintenant
+
+**Ajouts mineurs :**
+
+1. Ajout d'une nouvelle expérimentation pour désactiver les requêtes majeures vers l'API de Twitter (exemple : modifier son profil, supprimer un post)
+2. Ajout de la possibilité de tweeter avec une localisation
+3. (pas si mineure que ça, mais j'savais pas où le placer) Ajout de la possibilité de rechercher des tweets ou un utilisateur depuis le menu principale.
+
+**Arguments :**
+
+1. L'argument `--cp` fonctionne désormais, en plus de `-cp`
+4. Support de l'argument `--debug` dans plus d'éléments
+
+**Dépendances :**
+
+1. Update de moment.js vers la version 2.29.4 [[Raison]](https://snyk.io/vuln/npm:moment@2.29.1)
+6. Update d'express.js vers la version 4.18.1
+7. Update d'inquirer vers la version 8.2.4
+
+
 ## v5.0.0
 
 **Compte illimité :**
