@@ -1,3 +1,18 @@
+## v6.1.0
+
+**Disclaimer :**
+
+Depuis le mois de janvier 2023, l'utilisation de client tiers (par exemple, Twitterminal) n'est plus autorisée. Le développement de Twitterminal est donc interdit selon les nouvelles [conditions d'utilisations pour développeurs](https://developer.twitter.com/en/developer-terms/agreement).
+
+Sources : [iGen](https://www.igen.fr/app-store/2023/01/cest-officiellement-mort-pour-les-apps-twitter-135047), [The Verge](https://www.theverge.com/2023/1/19/23562947/twitter-third-party-client-tweetbot-twitterific-ban-rules), [Engadget](https://www.engadget.com/twitter-new-developer-terms-ban-third-party-clients-211247096.html).
+
+Pour l'instant, les fonctionnalités de Twitterminal semblent toujours fonctionner, mais celles-ci pourraient s'arrêter à tout moment, sans préavis.
+
+**Nouvelle fonctionnalité :**
+
+Il est désormais possible de vérifier et obtenir des informations sur un compte Twitter à partir de clés d'API (OAuth v1), puis d'enregistrer le compte dans la configuration, ou non.
+
+
 ## v6.0.0
 
 **Actions de masse :**
