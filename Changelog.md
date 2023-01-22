@@ -21,7 +21,7 @@ Les actions de masses sont désormais disponibles, avec une [page du wiki](https
 
 **Vue d'un profil :**
 
-Lors de l'affichage d'un profil, un menu permettant plusieurs options a été rajoutés :
+Lors de l'affichage d'un profil, un menu permettant plusieurs options a été rajouté :
 
 1. Affichage des tweets
 2. Affichage du profil dans le navigateur
@@ -113,7 +113,7 @@ Deux petites choses ont été modifiées dans cette version :
 
 L'ancien système de sauvegarde était... trop simple, même TROP simple. Il a donc été entièrement refait et ça rajoute quelques trucs cool
 
-1. [Johan Text](https://text.johanstickman.com) est désormais utilisé, qui rajoute de nombreuses possibilités (et en plus c'est chiffré).
+1. [Johan Text](https://text.johanstick.me) est désormais utilisé, qui rajoute de nombreuses possibilités (et en plus c'est chiffré).
 2. Les sauvegardes peuvent maintenant être supprimées.
 3. Lors de l'importation d'une sauvegarde, les précédentes exportations seront listées.
 4. Limite de taille de fichier lors de l'importation (ptdr imagine quelqu'un t'envoie une fausse backup de 20 go)
